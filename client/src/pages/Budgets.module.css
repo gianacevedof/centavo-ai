@@ -479,6 +479,33 @@
 .choiceBtn strong { font-size: var(--font-size-sm); }
 .choiceBtn span { font-size: var(--font-size-xs); color: var(--color-text-muted); }
 
+/* ============================================================
+   DARK MODE OVERRIDES FOR BUDGETS
+   ============================================================ */
+   :global(body.dark-mode) .addBtn {
+    background-color: var(--color-surface-muted);
+    color: var(--color-text);
+    border-color: var(--color-border);
+  }
+  
+  :global(body.dark-mode) .addBtn:hover {
+    background-color: #4b5563; /* Slightly lighter grey on hover */
+  }
+  
+  :global(body.dark-mode) .budgetCard,
+  :global(body.dark-mode) .goalCard,
+  :global(body.dark-mode) .donutCard {
+    background-color: var(--color-bg-card);
+  }
+  
+  :global(body.dark-mode) .sectionTitle {
+    color: var(--color-text);
+  }
+  
+  :global(body.dark-mode) .sectionSubtitle {
+    color: var(--color-text-muted);
+  }
+
   /* ============================================================
    DARK MODE OVERRIDES FOR BUDGET MODALS
    ============================================================ */
