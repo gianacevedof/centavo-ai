@@ -570,3 +570,41 @@
       text-align: center;
     }
   }
+
+/* ============================================================
+   DARK MODE OVERRIDES FOR TRANSACTIONS MODAL
+   ============================================================ */
+:global(.dark-mode) .modalContent {
+  background-color: var(--color-bg-card);
+  color: var(--color-text);
+}
+
+:global(.dark-mode) .modalTabs {
+  background-color: var(--color-surface-muted);
+}
+
+:global(.dark-mode) .modalTab {
+  color: var(--color-text-muted);
+}
+
+:global(.dark-mode) .modalTabActive {
+  background-color: var(--color-bg-card);
+  color: var(--color-text);
+}
+
+:global(.dark-mode) .formGroup input,
+:global(.dark-mode) .formGroup select {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+/* Fix for the native calendar icon */
+:global(.dark-mode) input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+:global(.dark-mode) .modalSubtitle,
+:global(.dark-mode) .formGroup label {
+  color: var(--color-text-muted);
+}
