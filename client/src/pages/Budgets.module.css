@@ -478,3 +478,55 @@
 
 .choiceBtn strong { font-size: var(--font-size-sm); }
 .choiceBtn span { font-size: var(--font-size-xs); color: var(--color-text-muted); }
+
+  /* ============================================================
+   DARK MODE OVERRIDES FOR BUDGET MODALS
+   ============================================================ */
+:global(body.dark-mode) .modalContent {
+  background-color: var(--color-bg-card);
+}
+
+:global(body.dark-mode) .modalContent h2 {
+  color: var(--color-text);
+}
+
+:global(body.dark-mode) .modalSubtitle {
+  color: var(--color-text-muted);
+}
+
+:global(body.dark-mode) .formGroup label {
+  color: var(--color-text);
+}
+
+:global(body.dark-mode) .formGroup input,
+:global(body.dark-mode) .formGroup select {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+/* Make placeholders readable in dark mode */
+:global(body.dark-mode) .formGroup input::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+/* Fix the native calendar icon */
+:global(body.dark-mode) input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+/* Ensure modal footer buttons are styled correctly */
+:global(body.dark-mode) .modalFooter {
+  border-top-color: var(--color-border);
+}
+
+:global(body.dark-mode) .outlineBtn {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+:global(body.dark-mode) .outlineBtn:hover {
+  background-color: var(--color-surface-muted);
+}
