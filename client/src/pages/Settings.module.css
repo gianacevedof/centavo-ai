@@ -155,3 +155,15 @@ input:checked + .slider:before { transform: translateX(20px); }
 :global(body.dark-mode) .dangerBtnFull { background-color: transparent; border-color: #ef4444; color: #ef4444; }
 :global(body.dark-mode) .dangerBtnFull:hover { background-color: rgba(239, 68, 68, 0.1); }
 :global(body.dark-mode) .selectInput { background-color: var(--color-surface-muted); color: var(--color-text); border-color: var(--color-border); }
+
+/* Fix for date inputs in dark mode */
+:global(body.dark-mode) .textInput {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+/* Fixes the little calendar icon color if needed */
+:global(body.dark-mode) .textInput::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
