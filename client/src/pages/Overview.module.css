@@ -424,3 +424,29 @@
       grid-template-columns: 36px 1fr auto;
     }
   }
+
+/* ============================================================
+   DARK MODE OVERRIDES FOR TIPS (OVERVIEW)
+   ============================================================ */
+:global(body.dark-mode) .tipCard {
+  /* Make the background darker to match the theme */
+  background-color: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+}
+
+:global(body.dark-mode) .tipCard strong {
+  /* Ensure the bold title is white/readable */
+  color: var(--color-text);
+}
+
+:global(body.dark-mode) .tipCard p {
+  /* Ensure the body text is also readable */
+  color: var(--color-text-muted);
+}
+
+/* Override the specific green/amber colors for dark mode */
+:global(body.dark-mode) .tipGreen,
+:global(body.dark-mode) .tipAmber {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text-muted);
+}
